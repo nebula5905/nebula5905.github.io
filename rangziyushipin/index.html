@@ -1,0 +1,956 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自愈视频_慢节奏疗愈影像_自然声音放松短片</title>
+<meta name="description" content="自愈视频专注慢节奏疗愈影像与自然声音短片，提供沉浸式放松、睡前减压与专注陪伴内容，让每一次观看都成为温柔的内在修复。">
+<meta name="keywords" content="自愈视频,疗愈影像,自然声音,放松短片">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#22303c;
+  --ink-soft:#4a5c68;
+  --primary:#2f6f6a;
+  --primary-deep:#1f4f4b;
+  --primary-light:#e6f2f0;
+  --accent:#c98a4b;
+  --accent-soft:#fdf2e6;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --line:#dde8e6;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,79,75,.10);
+  --shadow-hover:0 16px 40px rgba(31,79,75,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.container{width:100%;max-width:1160px;margin:0 auto;padding:0 5vw}
+@media(min-width:768px){.container{padding:0 32px}}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  height:68px;
+}
+.logo{
+  font-size:1.35rem;font-weight:700;letter-spacing:.5px;
+  color:var(--primary-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:10px;height:10px;border-radius:50%;
+  background:var(--accent);
+  box-shadow:0 0 0 4px var(--accent-soft);
+}
+.main-nav{display:none}
+.main-nav ul{display:flex;gap:1.65rem}
+.main-nav a{
+  font-size:.95rem;color:var(--ink-soft);
+  padding:.4rem 0;position:relative;transition:color .25s;
+}
+.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:0;
+  width:0;height:2px;background:var(--primary);
+  transition:width .3s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--primary-deep)}
+.main-nav a:hover::after,.main-nav a:focus-visible::after{width:100%}
+.header-actions{display:flex;align-items:center;gap:.75rem}
+.btn-cta{
+  display:none;
+  background:var(--primary);color:#fff;
+  padding:.55rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;
+  transition:background .25s,transform .25s;
+}
+.btn-cta:hover{background:var(--primary-deep);transform:translateY(-1px)}
+.menu-toggle{
+  display:flex;flex-direction:column;justify-content:center;gap:5px;
+  width:42px;height:42px;border-radius:10px;
+  border:1px solid var(--line);background:var(--card);
+}
+.menu-toggle span{
+  display:block;height:2px;width:20px;margin:0 auto;
+  background:var(--ink);border-radius:2px;transition:transform .3s,opacity .3s;
+}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-nav{
+  display:none;border-top:1px solid var(--line);
+  background:var(--bg);
+}
+.mobile-nav.open{display:block;animation:fadeDown .3s ease}
+.mobile-nav ul{padding:.75rem 5vw 1.25rem}
+.mobile-nav a{
+  display:block;padding:.8rem 0;font-size:1rem;
+  border-bottom:1px dashed var(--line);color:var(--ink-soft);
+}
+.mobile-nav a:last-child{border-bottom:none}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@media(min-width:768px){
+  .main-nav{display:block}
+  .menu-toggle{display:none}
+  .mobile-nav{display:none!important}
+  .btn-cta{display:inline-block}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:3.5rem 0 3rem;
+  background:linear-gradient(160deg,var(--primary-light) 0%,var(--bg) 55%,#f3f8f7 100%);
+}
+.hero::before{
+  content:"";position:absolute;right:-12%;top:-30%;
+  width:52vw;max-width:560px;aspect-ratio:1;
+  border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(201,138,75,.16),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{
+  display:grid;gap:2.2rem;
+  position:relative;z-index:1;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--card);border:1px solid var(--line);
+  padding:.35rem .9rem;border-radius:999px;
+  font-size:.82rem;color:var(--primary-deep);font-weight:600;
+  box-shadow:var(--shadow);width:fit-content;
+}
+.hero-badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--primary)}
+.hero h1{
+  font-size:clamp(1.8rem,5vw,3rem);
+  line-height:1.28;letter-spacing:.5px;
+  color:var(--primary-deep);
+  margin:1.1rem 0 1rem;
+  font-weight:800;
+}
+.hero h1 em{
+  font-style:normal;color:var(--accent);
+  position:relative;white-space:nowrap;
+}
+.hero p.lead{
+  font-size:clamp(.98rem,2.4vw,1.1rem);
+  color:var(--ink-soft);max-width:36rem;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.8rem 1.7rem;border-radius:999px;
+  font-size:.95rem;font-weight:600;
+  transition:transform .25s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--primary-deep);transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-ghost{background:var(--card);color:var(--primary-deep);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--primary);transform:translateY(-2px)}
+.hero-visual{
+  position:relative;border-radius:24px;overflow:hidden;
+  box-shadow:var(--shadow-hover);aspect-ratio:16/11;
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover}
+.hero-visual .play-tag{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.9);backdrop-filter:blur(6px);
+  border-radius:999px;padding:.5rem 1rem;
+  font-size:.8rem;font-weight:600;color:var(--primary-deep);
+  display:flex;align-items:center;gap:.45rem;
+}
+.play-tag .pulse{
+  width:9px;height:9px;border-radius:50%;background:var(--accent);
+  animation:pulse 2s infinite;
+}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(201,138,75,.5)}50%{box-shadow:0 0 0 7px rgba(201,138,75,0)}}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:1.5rem 2.5rem;
+  margin-top:2.4rem;padding-top:1.4rem;
+  border-top:1px solid var(--line);
+}
+.hero-stats .stat strong{
+  display:block;font-size:1.5rem;color:var(--primary-deep);line-height:1.2;
+}
+.hero-stats .stat span{font-size:.82rem;color:var(--ink-soft)}
+@media(min-width:900px){
+  .hero{padding:4.5rem 0 4rem}
+  .hero-inner{grid-template-columns:1.05fr .95fr;align-items:center;gap:3rem}
+}
+
+/* Section base */
+.section{padding:3.6rem 0}
+.section-alt{background:#fff}
+.section-head{max-width:44rem;margin:0 auto 2.2rem;text-align:center}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.6rem;
+}
+.section-head h2{
+  font-size:clamp(1.5rem,3.6vw,2.1rem);
+  color:var(--primary-deep);line-height:1.35;margin-bottom:.8rem;font-weight:800;
+}
+.section-head p{color:var(--ink-soft);font-size:.97rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.5rem}
+@media(min-width:640px){.grid-2{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.grid-3{grid-template-columns:repeat(3,1fr)}}
+.card{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c7dbd8}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-media .tag{
+  position:absolute;top:.8rem;left:.8rem;
+  background:rgba(255,255,255,.92);color:var(--primary-deep);
+  font-size:.75rem;font-weight:700;padding:.28rem .75rem;border-radius:999px;
+}
+.card-body{padding:1.25rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.12rem;color:var(--primary-deep);margin-bottom:.5rem;line-height:1.45}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-top:1.1rem;padding-top:.9rem;border-top:1px dashed var(--line);
+  font-size:.8rem;color:var(--ink-soft);
+}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  padding:.3rem .7rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.8rem;
+  transition:background .25s,color .25s,border-color .25s;
+}
+.like-btn:hover{border-color:var(--primary);color:var(--primary-deep)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a9662c}
+.like-btn.liked .heart{transform:scale(1.2)}
+.heart{transition:transform .25s;display:inline-block}
+
+/* Filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;
+  margin-bottom:2rem;
+}
+.filter-btn{
+  padding:.45rem 1.15rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);
+  font-size:.86rem;color:var(--ink-soft);
+  transition:all .25s;
+}
+.filter-btn:hover{border-color:var(--primary);color:var(--primary-deep)}
+.filter-btn.active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600}
+.no-result{
+  display:none;text-align:center;color:var(--ink-soft);
+  padding:2.5rem 0;font-size:.95rem;
+}
+.no-result.show{display:block}
+
+/* Feature list */
+.feature-row{
+  display:grid;gap:1.5rem;
+}
+@media(min-width:768px){.feature-row{grid-template-columns:repeat(2,1fr)}}
+.feature-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.6rem 1.5rem;
+  transition:box-shadow .3s,transform .3s;
+}
+.feature-item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.feature-icon{
+  width:46px;height:46px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--primary-light);color:var(--primary-deep);
+  font-size:1.3rem;font-weight:800;margin-bottom:1rem;
+}
+.feature-item h3{font-size:1.08rem;color:var(--primary-deep);margin-bottom:.5rem}
+.feature-item p{font-size:.9rem;color:var(--ink-soft)}
+
+/* Split content */
+.split{display:grid;gap:2rem;align-items:center}
+@media(min-width:900px){.split{grid-template-columns:1fr 1fr;gap:3.2rem}}
+.split-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3}
+.split-img img{width:100%;height:100%;object-fit:cover}
+.split h2{font-size:clamp(1.4rem,3.4vw,2rem);color:var(--primary-deep);margin-bottom:1rem;line-height:1.4}
+.split p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.9rem}
+.check-list{margin-top:1.2rem}
+.check-list li{
+  position:relative;padding-left:1.7rem;margin-bottom:.65rem;
+  font-size:.92rem;color:var(--ink-soft);
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;
+  width:1.15rem;height:1.15rem;border-radius:50%;
+  background:var(--primary-light);color:var(--primary-deep);
+  font-size:.72rem;font-weight:800;
+  display:flex;align-items:center;justify-content:center;
+}
+
+/* Testimonials */
+.quote-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.7rem 1.6rem;position:relative;
+  transition:box-shadow .3s,transform .3s;
+}
+.quote-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.quote-card::before{
+  content:"“";position:absolute;top:.4rem;right:1.2rem;
+  font-size:3.4rem;line-height:1;color:var(--primary-light);font-family:Georgia,serif;
+}
+.quote-card p{font-size:.93rem;color:var(--ink-soft);margin-bottom:1.1rem}
+.quote-author{display:flex;align-items:center;gap:.7rem}
+.quote-author .avatar{
+  width:38px;height:38px;border-radius:50%;object-fit:cover;
+}
+.quote-author strong{display:block;font-size:.88rem;color:var(--primary-deep)}
+.quote-author span{font-size:.76rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-list{max-width:52rem;margin:0 auto}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.9rem;overflow:hidden;transition:border-color .25s,box-shadow .25s;
+}
+.faq-item:hover{border-color:#c7dbd8}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1.15rem 1.3rem;font-size:.98rem;font-weight:600;
+  color:var(--primary-deep);text-align:left;
+}
+.faq-q .arrow{
+  flex:none;width:22px;height:22px;border-radius:50%;
+  background:var(--primary-light);color:var(--primary-deep);
+  display:flex;align-items:center;justify-content:center;
+  font-size:.8rem;transition:transform .3s,background .3s;
+}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);background:var(--primary);color:#fff}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+}
+.faq-a p{padding:0 1.3rem 1.2rem;font-size:.9rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{max-height:320px}
+
+/* Newsletter / action band */
+.band{
+  background:linear-gradient(135deg,var(--primary-deep),var(--primary));
+  border-radius:24px;padding:2.6rem 1.6rem;text-align:center;
+  color:#fff;position:relative;overflow:hidden;
+}
+.band::after{
+  content:"";position:absolute;left:-10%;bottom:-60%;
+  width:60%;aspect-ratio:1;border-radius:50%;
+  background:rgba(255,255,255,.06);
+}
+.band h2{font-size:clamp(1.35rem,3.4vw,1.9rem);margin-bottom:.7rem;position:relative;z-index:1}
+.band p{font-size:.93rem;opacity:.88;max-width:32rem;margin:0 auto 1.5rem;position:relative;z-index:1}
+.band-form{
+  display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;
+  position:relative;z-index:1;max-width:34rem;margin:0 auto;
+}
+.band-form input{
+  flex:1 1 220px;padding:.8rem 1.1rem;border-radius:999px;border:none;
+  font-size:.92rem;color:var(--ink);outline:none;
+}
+.band-form input:focus{box-shadow:0 0 0 3px rgba(255,255,255,.35)}
+.band-form button{
+  padding:.8rem 1.6rem;border-radius:999px;background:var(--accent);color:#fff;
+  font-weight:700;font-size:.92rem;transition:background .25s,transform .25s;
+}
+.band-form button:hover{background:#b5773a;transform:translateY(-2px)}
+.form-note{font-size:.8rem;margin-top:.9rem;min-height:1.2em;position:relative;z-index:1}
+
+/* Footer */
+.site-footer{background:#1b2e2c;color:#c8d8d5;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;gap:2rem}
+@media(min-width:768px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+.footer-brand .logo{color:#fff;margin-bottom:.9rem}
+.footer-brand p{font-size:.86rem;color:#9fb6b2;max-width:22rem}
+.footer-col h4{font-size:.92rem;color:#fff;margin-bottom:1rem;font-weight:700}
+.footer-col ul li{margin-bottom:.55rem}
+.footer-col a{font-size:.86rem;color:#9fb6b2;transition:color .25s}
+.footer-col a:hover{color:#fff}
+.footer-bottom{
+  margin-top:2.4rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  font-size:.8rem;color:#8aa19d;
+}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--primary-deep);color:#fff;padding:.75rem 1.4rem;
+  border-radius:999px;font-size:.88rem;box-shadow:var(--shadow-hover);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:200;
+  width:44px;height:44px;border-radius:50%;
+  background:var(--primary);color:#fff;font-size:1.1rem;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:opacity .3s,transform .3s,background .25s;
+}
+.back-top.show{opacity:1;pointer-events:auto;transform:none}
+.back-top:hover{background:var(--primary-deep)}
+.save-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  padding:.3rem .7rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.8rem;transition:all .25s;
+}
+.save-btn:hover{border-color:var(--primary);color:var(--primary-deep)}
+.save-btn.saved{background:var(--primary-light);border-color:var(--primary);color:var(--primary-deep);font-weight:600}
+a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:2px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="自愈视频首页"><span class="dot" aria-hidden="true"></span>自愈视频</a>
+    <nav class="main-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于理念</a></li>
+        <li><a href="#collections">影像合集</a></li>
+        <li><a href="#methods">疗愈方式</a></li>
+        <li><a href="#stories">观者回声</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="#subscribe" class="btn-cta">订阅影像月刊</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="打开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航">
+    <ul>
+      <li><a href="#about">关于理念</a></li>
+      <li><a href="#collections">影像合集</a></li>
+      <li><a href="#methods">疗愈方式</a></li>
+      <li><a href="#stories">观者回声</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="hero-badge">慢节奏疗愈影像品牌</span>
+        <h1 id="hero-title">让自愈视频成为日常里<em>温柔的修复</em></h1>
+        <p class="lead">自愈视频以缓慢的镜头、真实的环境声与克制的叙事，记录山林、潮汐、炉火与光影的呼吸。我们相信，观看一段安静的画面，也是在给情绪留出缓冲的余地。</p>
+        <div class="hero-cta">
+          <a href="#collections" class="btn btn-primary">浏览影像合集</a>
+          <a href="#about" class="btn btn-ghost">了解品牌理念</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>320+</strong><span>疗愈影像短片</span></div>
+          <div class="stat"><strong>48万</strong><span>累计观看看次</span></div>
+          <div class="stat"><strong>4.9</strong><span>观者综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=900&q=70" alt="晨光穿过薄雾笼罩的森林，自愈视频疗愈影像常用场景" loading="eager">
+        <span class="play-tag"><span class="pulse" aria-hidden="true"></span>林间晨雾 · 12:40 慢影像</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section section-alt" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="split">
+        <div class="split-img">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=70" alt="阳光穿过高大树林形成光束，代表自愈视频的自然影像取材" loading="lazy">
+        </div>
+        <div>
+          <span class="kicker" style="color:var(--accent);font-size:.8rem;font-weight:700;letter-spacing:2px;">关于理念</span>
+          <h2 id="about-title">自愈视频，把注意力还给身体与情绪</h2>
+          <p>自愈视频诞生于一个朴素的想法：当生活节奏越来越快，人需要一段不催促自己的时间。我们把镜头放慢，把配乐减到最少，保留风声、水声与远处的鸟鸣，让画面成为可以停留的空间。</p>
+          <p>每一支自愈视频都经过场景筛选与声音校准。我们避免强烈剪辑与高饱和调色，也避免制造情绪压力，只呈现自然本身的层次。观看者可以只是看着，也可以借此进入呼吸练习、睡前放松或专注工作的状态。</p>
+          <ul class="check-list">
+            <li>真实环境声采集，保留空间层次与自然细节</li>
+            <li>单镜头长时段拍摄，减少视觉跳切带来的疲劳</li>
+            <li>适配睡前、冥想、阅读与办公等多种使用情境</li>
+            <li>内容分级标签，方便按情绪需求快速选择</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections with filter -->
+  <section class="section" id="collections" aria-labelledby="collections-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">影像合集</span>
+        <h2 id="collections-title">按情绪挑选一段自愈视频</h2>
+        <p>不同状态需要不同的陪伴。你可以用下方标签筛选近期上线的疗愈影像，也可以直接浏览全部合集，找到此刻最合适的那一段。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="影像类型筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="nature">自然声景</button>
+        <button class="filter-btn" data-filter="sleep">睡前放松</button>
+        <button class="filter-btn" data-filter="focus">专注陪伴</button>
+        <button class="filter-btn" data-filter="light">光影慢镜</button>
+      </div>
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-cat="nature">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=700&q=70" alt="雨滴落在湖面形成细密涟漪的自愈视频自然画面" loading="lazy">
+            <span class="tag">自然声景</span>
+          </div>
+          <div class="card-body">
+            <h3>雨后湖面的三十七分钟</h3>
+            <p>从第一滴雨到云层散开，固定机位记录湖面涟漪与远处水鸟。适合午休后需要重新安定的人。</p>
+            <div class="card-meta">
+              <span>时长 37:12</span>
+              <button class="like-btn" data-like aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="like-count">128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="sleep">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="夜色下平静海浪缓慢拍打沙滩的睡前自愈视频画面" loading="lazy">
+            <span class="tag">睡前放松</span>
+          </div>
+          <div class="card-body">
+            <h3>退潮之后的海岸线</h3>
+            <p>低机位跟随潮水退去，交替收录细浪与沙粒摩擦声。音量经过夜间友好处理，不惊扰入睡节奏。</p>
+            <div class="card-meta">
+              <span>时长 52:08</span>
+              <button class="like-btn" data-like aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="like-count">246</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="focus">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1499002238440-d264edd596ec?auto=format&fit=crop&w=700&q=70" alt="窗边书桌与绿植的安静场景，自愈视频专注陪伴影像" loading="lazy">
+            <span class="tag">专注陪伴</span>
+          </div>
+          <div class="card-body">
+            <h3>窗边一整天的时间流</h3>
+            <p>延时与实拍交替，记录桌面光影移动。没有旁白与明显旋律，适合阅读、写作与整理思绪。</p>
+            <div class="card-meta">
+              <span>时长 1:20:00</span>
+              <button class="like-btn" data-like aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="like-count">193</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="light">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="黄昏暖色光线穿过山谷的自愈视频光影慢镜画面" loading="lazy">
+            <span class="tag">光影慢镜</span>
+          </div>
+          <div class="card-body">
+            <h3>山谷里的黄昏二十分钟</h3>
+            <p>从金色斜阳到蓝调时刻，一镜到底呈现色温变化。适合傍晚收工后让视觉慢慢放松。</p>
+            <div class="card-meta">
+              <span>时长 20:45</span>
+              <button class="like-btn" data-like aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="like-count">87</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="nature">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=700&q=70" alt="阳光透过树叶洒落林间小径的自愈视频森林场景" loading="lazy">
+            <span class="tag">自然声景</span>
+          </div>
+          <div class="card-body">
+            <h3>林间小径的呼吸节拍</h3>
+            <p>跟拍脚步与风声同步，节奏缓慢均匀。许多观者把它当作晨间拉伸与深呼吸的背景。</p>
+            <div class="card-meta">
+              <span>时长 28:30</span>
+              <button class="like-btn" data-like aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="like-count">154</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="focus">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=70" alt="木质桌面上的书本与暖灯，自愈视频专注陪伴使用场景" loading="lazy">
+            <span class="tag">专注陪伴</span>
+          </div>
+          <div class="card-body">
+            <h3>旧书页与台灯的深夜</h3>
+            <p>低照度暖光画面搭配翻页与远处车流声，适合需要长时间专注的夜晚，也适合作为阅读陪伴。</p>
+            <div class="card-meta">
+              <span>时长 45:00</span>
+              <button class="like-btn" data-like aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="like-count">211</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">当前筛选下暂无影像，试试其他标签。</p>
+    </div>
+  </section>
+
+  <!-- Methods -->
+  <section class="section section-alt" id="methods" aria-labelledby="methods-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">疗愈方式</span>
+        <h2 id="methods-title">一段自愈视频可以怎样被使用</h2>
+        <p>观看不是任务。我们把常见的使用方式整理为四个方向，你可以按当下的需要自由组合，不必严格遵循顺序。</p>
+      </div>
+      <div class="feature-row">
+        <div class="feature-item">
+          <div class="feature-icon" aria-hidden="true">呼</div>
+          <h3>呼吸与节律练习</h3>
+          <p>跟随画面中潮汐或树叶的摆动调整呼吸长度，让视线与呼吸同步。比单纯计时更容易坚持，也更少压迫感。</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon" aria-hidden="true">眠</div>
+          <h3>睡前情绪缓冲</h3>
+          <p>睡前播放低亮度、低对比的自愈视频，避免强刺激内容。声音控制在温和区间，帮助身体从忙碌状态缓慢过渡。</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon" aria-hidden="true">专</div>
+          <h3>专注时的背景陪伴</h3>
+          <p>选择无旁白、无突发声响的长时段影像，为阅读与写作提供稳定背景。画面变化缓慢，不争夺注意力。</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon" aria-hidden="true">感</div>
+          <h3>情绪命名与记录</h3>
+          <p>用影像帮助自己辨认当下感受，再写下三五个描述词。观看之后保留一点空白，比立刻回到信息流更重要。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section class="section" id="stories" aria-labelledby="stories-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">观者回声</span>
+        <h2 id="stories-title">他们如何与自愈视频相处</h2>
+        <p>来自不同生活节奏的观者反馈。我们保留原意，仅做适度整理。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="quote-card">
+          <p>每天下班后我会看一段海岸的影像，不看手机也不回消息。二三十分钟之后，胸口那股紧绷感会松一些。</p>
+          <div class="quote-author">
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=80&q=60" alt="观者林女士头像" loading="lazy">
+            <div><strong>林女士</strong><span>城市通勤者 · 关注自愈视频一年</span></div>
+          </div>
+        </div>
+        <div class="quote-card">
+          <p>我把它当作写论文时的背景。没有旁白，也没有突然的鼓点，思路断掉的时候看一眼窗外画面就能续上。</p>
+          <div class="quote-author">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&q=60" alt="观者周先生头像" loading="lazy">
+            <div><strong>周先生</strong><span>研究生 · 专注陪伴高频用户</span></div>
+          </div>
+        </div>
+        <div class="quote-card">
+          <p>睡前给我母亲放一段林间声音，她不看画面也能安静下来。比起强行让她放下手机，这样更自然。</p>
+          <div class="quote-author">
+            <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=80&q=60" alt="观者陈女士头像" loading="lazy">
+            <div><strong>陈女士</strong><span>照护者 · 睡前放松场景使用者</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Behind the scenes -->
+  <section class="section section-alt" aria-labelledby="making-title">
+    <div class="container">
+      <div class="split">
+        <div>
+          <span class="kicker" style="color:var(--accent);font-size:.8rem;font-weight:700;letter-spacing:2px;">制作手记</span>
+          <h2 id="making-title">自愈视频的镜头背后</h2>
+          <p>一支十二分钟的自愈视频，往往需要整天的等待。我们在清晨四点进入拍摄点，等云层移动、等风停在合适的角度，也等一段没有人为噪音的完整声音。</p>
+          <p>后期阶段，我们优先处理声音而非画面。环境声中的突兀频段会被单独修整，画面只做轻微的亮度与色彩平衡，尽量保留现场本来的质感。</p>
+          <p>每支短片上线前会经过夜间观看测试，确认在小屏幕、低亮度环境下依然舒适。这个过程并不高效，但它决定了观看时的体感。</p>
+          <ul class="check-list">
+            <li>单支短片平均拍摄时长 6 至 10 小时</li>
+            <li>环境声采样使用双耳录音，保留方位感</li>
+            <li>避免强烈频闪与快速运镜，降低视觉负担</li>
+          </ul>
+        </div>
+        <div class="split-img">
+          <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=900&q=70" alt="摄影师在自然环境中架设设备拍摄自愈视频的画面" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于自愈视频的疑问</h2>
+        <p>如果你第一次接触这类内容，以下几个问题也许能帮你更快找到合适的方式。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">自愈视频和普通风景视频有什么区别？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>自愈视频更强调节奏与观看负担的控制。我们减少剪辑点、避免高饱和调色，并对声音做夜间友好处理，让画面可以被长时间观看而不会造成额外刺激。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">需要戴耳机观看吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不强求。使用耳机能更好感受环境声的方位与细节，但外放同样可以观看。睡前场景建议将音量调至刚能听见的位置，避免影响入睡。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看多久比较合适？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>没有固定标准。有人用十分钟做呼吸缓冲，也有人整晚播放作为背景。建议先从十到二十分钟开始，观察自己的感受，再决定是否延长。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容适合哪些人群？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>适合希望降低信息刺激、需要专注背景或睡前缓冲的普通观看者。自愈视频是日常陪伴内容，不替代专业心理或医疗服务，如有持续困扰请寻求专业帮助。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新的疗愈影像多久更新一次？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>自然声景与光影慢镜通常每月更新两到三支，睡前与专注长视频更新频率稍低。订阅影像月刊可以第一时间收到上新与场景推荐。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe band -->
+  <section class="section" id="subscribe" aria-labelledby="subscribe-title">
+    <div class="container">
+      <div class="band">
+        <h2 id="subscribe-title">订阅自愈视频影像月刊</h2>
+        <p>每月一封安静的信：新上线影像、场景推荐与一段可跟随的呼吸练习。不打扰，可随时退订。</p>
+        <form class="band-form" id="subscribeForm">
+          <input type="email" id="emailInput" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">订阅</button>
+        </form>
+        <p class="form-note" id="formNote" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="dot" aria-hidden="true" style="background:#c98a4b"></span>自愈视频</div>
+        <p>慢节奏疗愈影像与自然声音品牌。把注意力还给身体与情绪，让每一次观看都成为温柔的修复。</p>
+      </div>
+      <div class="footer-col">
+        <h4>探索</h4>
+        <ul>
+          <li><a href="#about">关于理念</a></li>
+          <li><a href="#collections">影像合集</a></li>
+          <li><a href="#methods">疗愈方式</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#collections">自然声景</a></li>
+          <li><a href="#collections">睡前放松</a></li>
+          <li><a href="#collections">专注陪伴</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>联系</h4>
+        <ul>
+          <li><a href="#subscribe">订阅月刊</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#" data-copy>复制本页链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 自愈视频 · 保留所有权利</span>
+      <span>内容为日常陪伴影像，不替代专业医疗建议</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "自愈视频",
+  "description": "自愈视频是专注慢节奏疗愈影像与自然声音短片的品牌，提供沉浸式放松、睡前减压与专注陪伴内容。",
+  "slogan": "让每一次观看都成为温柔的修复",
+  "url": "https://www.ziyushipin.example",
+  "logo": "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=200&q=60"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "自愈视频和普通风景视频有什么区别？",
+      "acceptedAnswer": {"@type": "Answer", "text": "自愈视频更强调节奏与观看负担的控制，减少剪辑点、避免高饱和调色，并对声音做夜间友好处理。"}
+    },
+    {
+      "@type": "Question",
+      "name": "需要戴耳机观看自愈视频吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "不强求，使用耳机能更好感受环境声的方位与细节，外放同样可以观看。"}
+    },
+    {
+      "@type": "Question",
+      "name": "自愈视频观看多久比较合适？",
+      "acceptedAnswer": {"@type": "Answer", "text": "没有固定标准，建议先从十到二十分钟开始，观察自己的感受再决定是否延长。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var toggle = document.getElementById('menuToggle');
+  var mobileNav = document.getElementById('mobileNav');
+  toggle.addEventListener('click', function(){
+    var open = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!open));
+    mobileNav.classList.toggle('open', !open);
+  });
+  mobileNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      toggle.setAttribute('aria-expanded','false');
+      mobileNav.classList.remove('open');
+    });
+  });
+
+  /* Card filter */
+  var filterBar = document.getElementById('filterBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var noResult = document.getElementById('noResult');
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.filter-btn');
+    if(!btn) return;
+    filterBar.querySelectorAll('.filter-btn').forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    var key = btn.getAttribute('data-filter');
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = key === 'all' || card.getAttribute('data-cat') === key;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  });
+
+  /* Likes */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var heart = btn.querySelector('.heart');
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      heart.textContent = liked ? '♥' : '♡';
+      btn.setAttribute('aria-pressed', String(liked));
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        var b = i.querySelector('.faq-q');
+        if(b) b.setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Subscribe form */
+  var form = document.getElementById('subscribeForm');
+  var note = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('emailInput');
+    var val = input.value.trim();
+    if(!val || val.indexOf('@') < 0 || val.indexOf('.') < 0){
+      note.textContent = '请输入有效的邮箱地址后再订阅。';
+      note.style.color = '#ffe0b8';
+      return;
+    }
+    note.textContent = '订阅成功，影像月刊将发送至 ' + val;
+    note.style.color = '#ffffff';
+    input.value = '';
+    showToast('已加入自愈视频影像月刊');
+  });
+
+  /* Copy link */
+  document.querySelectorAll('[data-copy]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('本页链接已复制');
+        }).catch(function(){
+          showToast('链接：' + url);
+        });
+      } else {
+        showToast('链接：' + url);
+      }
+    });
+  });
+
+  /* Back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
