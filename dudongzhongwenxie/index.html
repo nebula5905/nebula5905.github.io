@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文_中文学习与汉字文化_中文写作与阅读推广</title>
+<meta name="description" content="中文是世界上最古老而充满活力的语言之一。本站聚焦中文学习、汉字文化、中文写作与阅读推广，提供学习路径、名家作品解读、写作技巧与线下活动资讯。">
+<meta name="keywords" content="中文,中文学习,汉字文化,中文写作,中文阅读,汉语">
+<meta name="theme-color" content="#1f5f8b">
+<link rel="canonical" href="https://www.zhongwen.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "中文 · 汉字文化推广站",
+  "url": "https://www.zhongwen.example.com/",
+  "description": "聚焦中文学习、汉字文化、中文写作与阅读推广的品牌官方网站。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中文文化推广会",
+    "logo": "https://www.zhongwen.example.com/logo.png"
+  }
+}
+</script>
+<style>
+  :root{
+    --main:#1f5f8b;
+    --main-dark:#164563;
+    --main-light:#3f86b6;
+    --accent:#c96a3d;
+    --accent-soft:#f3e0d4;
+    --ink:#22313f;
+    --ink-soft:#4c5c6b;
+    --line:#d8e2ea;
+    --bg:#f4f8fb;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 8px 24px rgba(31,95,139,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Source Han Sans SC",system-ui,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--main);text-decoration:none;}
+  a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+  ul{list-style:none;}
+  .wrap{width:min(1160px,92vw);margin:0 auto;}
+  .btn{
+    display:inline-block;padding:.65rem 1.4rem;border-radius:999px;border:1px solid transparent;
+    background:var(--main);color:#fff;font-size:.95rem;cursor:pointer;transition:.25s;
+  }
+  .btn:hover,.btn:focus{background:var(--main-dark);color:#fff;text-decoration:none;transform:translateY(-2px);}
+  .btn.ghost{background:transparent;color:var(--main);border-color:var(--main);}
+  .btn.ghost:hover,.btn.ghost:focus{background:var(--main);color:#fff;}
+
+  /* 顶部信息 */
+  .topbar{background:var(--main-dark);color:#dbeaf4;font-size:.82rem;}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:.4rem 0;flex-wrap:wrap;gap:.4rem;">
+  }
+  .topbar a{color:#dbeaf4;}
+
+  /* 导航 */
+  header.site{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0;gap:1rem;}
+  .logo{
+    font-size:1.5rem;font-weight:800;letter-spacing:.18em;color:var(--main);
+    display:flex;align-items:center;gap:.5rem;
+  }
+  .logo span.dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block;}
+  .menu{display:flex;gap:1.3rem;align-items:center;}
+  .menu a{color:var(--ink-soft);font-size:.95rem;position:relative;padding:.2rem 0;}
+  .menu a::after{
+    content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--accent);transition:.25s;
+  }
+  .menu a:hover::after,.menu a:focus::after{width:100%;}
+  .menu a.active{color:var(--main);font-weight:600;}
+  .toggle{
+    display:none;background:none;border:1px solid var(--line);border-radius:8px;
+    width:44px;height:40px;cursor:pointer;color:var(--main);font-size:1.2rem;
+  }
+  @media (max-width:860px){
+    .toggle{display:block;}
+    .menu{
+      display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+      flex-direction:column;padding:1rem 5vw 1.4rem;border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);gap:.9rem;
+    }
+    .menu.open{display:flex;}
+  }
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(135deg,#1f5f8b 0%,#2c739f 55%,#3f86b6 100%);
+    color:#fff;padding:4.2rem 0 4.6rem;position:relative;overflow:hidden;
+  }
+  .hero::before{
+    content:"文";position:absolute;right:-2rem;top:-3rem;font-size:22rem;line-height:1;
+    color:rgba(255,255,255,.06);font-weight:800;
+  }
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;}
+  .hero h1{font-size:clamp(1.8rem,4vw,2.9rem);line-height:1.3;margin-bottom:1rem;letter-spacing:.03em;}
+  .hero h1 em{font-style:normal;color:#ffd9a8;}
+  .hero p{font-size:1.02rem;color:#e3f0f9;margin-bottom:1.6rem;max-width:36rem;}
+  .hero-figure img{border-radius:var(--radius);box-shadow:0 18px 40px rgba(0,0,0,.25);}
+  @media (max-width:860px){
+    .hero .wrap{grid-template-columns:1fr;}
+    .hero{padding:2.8rem 0 3rem;}
+  }
+
+  /* 通用区块 */
+  section{padding:4rem 0;}
+  .sec-head{margin-bottom:2.2rem;max-width:44rem;}
+  .kicker{
+    display:inline-block;font-size:.8rem;letter-spacing:.2em;color:var(--accent);
+    background:var(--accent-soft);padding:.2rem .8rem;border-radius:999px;margin-bottom:.8rem;font-weight:600;
+  }
+  h2{font-size:clamp(1.5rem,3vw,2.1rem);color:var(--main-dark);line-height:1.35;margin-bottom:.7rem;}
+  h3{font-size:1.18rem;color:var(--main);margin-bottom:.5rem;}
+  .sec-head p{color:var(--ink-soft);font-size:.98rem;}
+
+  /* 数据栏 */
+  .stats{background:#e8f1f7;}
+  .stats .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+  .stat b{display:block;font-size:clamp(1.5rem,3.4vw,2.2rem);color:var(--main);line-height:1.2;}
+  .stat span{font-size:.88rem;color:var(--ink-soft);}
+  @media (max-width:640px){.stats .grid{grid-template-columns:repeat(2,1fr);}}
+
+  /* 卡片网格 */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .card{
+    background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    transition:.28s;display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd4e4;}
+  .card figure img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card .body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;gap:.5rem;}
+  .card p{font-size:.92rem;color:var(--ink-soft);flex:1;}
+  .tag{
+    display:inline-block;font-size:.75rem;color:var(--main);background:#e8f1f7;
+    padding:.12rem .6rem;border-radius:999px;font-weight:600;
+  }
+  .card .meta{font-size:.8rem;color:#7b8b99;display:flex;justify-content:space-between;align-items:center;}
+  @media (max-width:980px){.cards{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:620px){.cards{grid-template-columns:1fr;}}
+
+  /* 筛选 */
+  .filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.35rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--main-light);color:var(--main);}
+  .chip.on{background:var(--main);border-color:var(--main);color:#fff;}
+  .searchbox{display:flex;gap:.5rem;margin-left:auto;}
+  .searchbox input{
+    border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;font-size:.9rem;width:15rem;
+    outline:none;transition:.2s;font-family:inherit;
+  }
+  .searchbox input:focus{border-color:var(--main-light);box-shadow:0 0 0 3px rgba(63,134,182,.15);}
+  @media (max-width:620px){.searchbox{width:100%;margin-left:0;}.searchbox input{width:100%;}}
+  .no-result{color:var(--ink-soft);font-size:.92rem;padding:1rem 0;}
+
+  /* 双栏文章 */
+  .split{display:grid;grid-template-columns:1.55fr 1fr;gap:2rem;align-items:start;}
+  @media (max-width:900px){.split{grid-template-columns:1fr;}}
+  .article-list{display:flex;flex-direction:column;gap:1.2rem;}
+  .article{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+    transition:.25s;
+  }
+  .article:hover{border-color:#bcd4e4;box-shadow:var(--shadow);}
+  .article h3{font-size:1.12rem;}
+  .article p{font-size:.92rem;color:var(--ink-soft);margin:.4rem 0 .8rem;}
+  .actions{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;font-size:.85rem;}
+  .act{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .8rem;
+    cursor:pointer;color:var(--ink-soft);transition:.2s;font-family:inherit;font-size:.82rem;
+  }
+  .act:hover{border-color:var(--main-light);color:var(--main);}
+  .act.liked{background:#fdece3;border-color:var(--accent);color:var(--accent);font-weight:600;}
+  .act.saved{background:#e8f1f7;border-color:var(--main);color:var(--main);font-weight:600;}
+  .aside{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;
+  }
+  .aside h3{margin-bottom:.8rem;}
+  .aside li{padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.92rem;color:var(--ink-soft);}
+  .aside li:last-child{border-bottom:none;}
+  .aside li a{color:var(--ink-soft);}
+
+  /* 时间线 */
+  .timeline{position:relative;padding-left:1.6rem;border-left:2px solid #cfe0ec;display:flex;flex-direction:column;gap:1.6rem;}
+  .timeline .item{position:relative;}
+  .timeline .item::before{
+    content:"";position:absolute;left:-2.06rem;top:.45rem;width:.85rem;height:.85rem;border-radius:50%;
+    background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+  }
+  .timeline time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.05em;}
+  .timeline h3{font-size:1.05rem;margin:.2rem 0 .3rem;}
+  .timeline p{font-size:.9rem;color:var(--ink-soft);}
+
+  /* 引用 */
+  .quote{
+    background:linear-gradient(120deg,#e8f1f7,#f4f8fb);border-left:5px solid var(--main);
+    padding:1.4rem 1.6rem;border-radius:0 var(--radius) var(--radius) 0;margin:1.4rem 0;
+  }
+  .quote p{font-size:1rem;color:var(--main-dark);}
+  .quote cite{display:block;margin-top:.6rem;font-size:.85rem;color:var(--ink-soft);font-style:normal;}
+
+  /* FAQ */
+  .faq{display:flex;flex-direction:column;gap:.8rem;max-width:52rem;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;cursor:pointer;
+    font-size:.98rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+    font-family:inherit;transition:.2s;
+  }
+  .faq-q:hover{color:var(--main);background:#f7fbfd;}
+  .faq-q .sign{color:var(--main);font-weight:800;transition:.25s;}
+  .faq-item.open .sign{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--ink-soft);font-size:.92rem;}
+  .faq-a p{padding:0 1.2rem 1rem;}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(135deg,#1f5f8b,#2f80ad);color:#fff;border-radius:18px;
+    padding:2.6rem 2rem;text-align:center;
+  }
+  .cta h2{color:#fff;}
+  .cta p{color:#e3f0f9;max-width:40rem;margin:.6rem auto 1.4rem;}
+  .cta .btn{background:#fff;color:var(--main);}
+  .cta .btn:hover{background:var(--accent-soft);color:var(--main-dark);}
+
+  /* 页脚 */
+  footer{background:#16455f;color:#c9ddec;padding:3rem 0 1.4rem;font-size:.9rem;}
+  .f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem;}
+  footer h4{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+  footer a{color:#c9ddec;}
+  footer li{padding:.2rem 0;}
+  .f-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#a7c4d8;}
+  @media (max-width:860px){.f-grid{grid-template-columns:1fr 1fr;}}
+  @media (max-width:520px){.f-grid{grid-template-columns:1fr;}}
+
+  /* 回到顶部 & Toast */
+  #toTop{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    border:none;background:var(--main);color:#fff;font-size:1.1rem;cursor:pointer;
+    opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow);z-index:60;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--accent);}
+  #toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+    background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+  /* 弹层 */
+  .modal{
+    position:fixed;inset:0;background:rgba(20,40,55,.55);display:none;align-items:center;justify-content:center;
+    padding:1.2rem;z-index:90;
+  }
+  .modal.show{display:flex;}
+  .modal-box{
+    background:#fff;border-radius:16px;max-width:30rem;width:100%;padding:1.8rem;position:relative;
+  }
+  .modal-box h3{margin-bottom:.8rem;}
+  .modal-box p{font-size:.92rem;color:var(--ink-soft);margin-bottom:1rem;}
+  .modal-box input,.modal-box textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+    font-family:inherit;font-size:.9rem;margin-bottom:.8rem;outline:none;
+  }
+  .modal-box input:focus,.modal-box textarea:focus{border-color:var(--main-light);}
+  .close{
+    position:absolute;right:1rem;top:.8rem;background:none;border:none;font-size:1.4rem;
+    cursor:pointer;color:#8b9aa7;line-height:1;
+  }
+  .close:hover{color:var(--accent);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>中文 · 汉字文化推广站　—　让每一个汉字被读懂的每一天</span>
+    <span><a href="#contact">合作联系</a>　|　2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#" class="logo" aria-label="中文首页">中文<span class="dot"></span></a>
+    <button class="toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#about" class="active">关于中文</a></li>
+        <li><a href="#courses">学习路径</a></li>
+        <li><a href="#works">作品解读</a></li>
+        <li><a href="#writing">写作方法</a></li>
+        <li><a href="#events">文化活动</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero" id="about" style="padding-top:3.4rem;">
+    <div class="wrap">
+      <div>
+        <span class="kicker">汉字 · 阅读 · 写作</span>
+        <h1>读懂<em>中文</em>，写好自己的每一句话</h1>
+        <p>中文承载着数千年的书写传统，也是当代人日常沟通、表达与思考的工具。从字形字源到篇章结构，从经典阅读到今日写作，我们用系统而亲切的方式，陪你把中文读深、写稳、用活。</p>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap;">
+          <a href="#courses" class="btn">查看学习路径</a>
+          <a href="#events" class="btn ghost" style="background:#fff;">近期线下活动</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="书桌上摊开的中文书籍与毛笔，属于中文阅读与书写场景" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section class="stats" style="padding:2.4rem 0;">
+    <div class="wrap grid">
+      <div class="stat"><b>3,300+</b><span>常用汉字分级整理</span></div>
+      <div class="stat"><b>120</b><span>篇中文经典导读</span></div>
+      <div class="stat"><b>36</b><span>期中文写作训练营</span></div>
+      <div class="stat"><b>18</b><span>座城市阅读共学点</span></div>
+    </div>
+  </section>
+
+  <!-- 学习路径 -->
+  <section id="courses">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">学习路径</span>
+        <h2>从识汉字到写篇章的中文进阶路线</h2>
+        <p>不同的起点需要不同的中文学习方式。我们把中文能力拆成字形、语感、阅读、表达四个层次，每一层都配有可以落地的练习与讲解，避免只停留在背词表。</p>
+      </div>
+
+      <div class="filters" id="filterBar">
+        <button class="chip on" data-cat="all">全部</button>
+        <button class="chip" data-cat="字形">汉字字形</button>
+        <button class="chip" data-cat="阅读">中文阅读</button>
+        <button class="chip" data-cat="写作">中文写作</button>
+        <div class="searchbox">
+          <input type="search" id="searchInput" placeholder="搜索学习模块，如：偏旁" aria-label="搜索学习模块">
+        </div>
+      </div>
+
+      <div class="cards" id="courseGrid">
+        <article class="card" data-cat="字形" data-key="汉字 字形 偏旁 部首 字源">
+          <figure><img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80" alt="翻开的字典与笔记，用于中文汉字字形与偏旁学习" loading="lazy"></figure>
+          <div class="body">
+            <span class="tag">汉字字形</span>
+            <h3>偏旁与部首：汉字的结构密码</h3>
+            <p>从形声字的声旁与形旁入手，理解一个陌生汉字为何能被“猜”出来。适合希望系统中文字形、提升识字效率的学习者。</p>
+            <div class="meta"><span>入门 · 24 讲</span><span>约 8 小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="阅读" data-key="中文 阅读 精读 篇章 语感">
+          <figure><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80" alt="书架与阅读空间，用于中文精读与语感培养" loading="lazy"></figure>
+          <div class="body">
+            <span class="tag">中文阅读</span>
+            <h3>精读训练：把一篇文章读透</h3>
+            <p>教你在中文阅读中标记主干、辨认转折、梳理层次，用三遍阅读法把一篇短文读成自己的语感积累。</p>
+            <div class="meta"><span>进阶 · 18 讲</span><span>约 6 小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="写作" data-key="中文 写作 句子 段落 表达">
+          <figure><img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80" alt="纸笔书写中的中文写作练习场景" loading="lazy"></figure>
+          <div class="body">
+            <span class="tag">中文写作</span>
+            <h3>句子到段落：中文表达的骨架</h3>
+            <p>从一句话的主谓宾开始，练习把观点拆成有逻辑的中文段落，解决“想到很多却写不清楚”的常见困境。</p>
+            <div class="meta"><span>通用 · 20 讲</span><span>约 7 小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="字形" data-key="中文 汉字 笔顺 书写 规范">
+          <figure><img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=80" alt="书桌上铺开的稿纸与书写工具，用于中文规范书写练习" loading="lazy"></figure>
+          <div class="body">
+            <span class="tag">汉字字形</span>
+            <h3>笔顺与规范：写对每一个汉字</h3>
+            <p>整理常用字中容易出现笔顺错误的汉字，配合书写节奏讲解，让中文书写既正确又流畅。</p>
+            <div class="meta"><span>入门 · 12 讲</span><span>约 4 小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="阅读" data-key="中文 阅读 经典 散文 小说">
+          <figure><img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=800&q=80" alt="窗边阅读的中文书籍与自然光线" loading="lazy"></figure>
+          <div class="body">
+            <span class="tag">中文阅读</span>
+            <h3>散文与小说：两种中文叙述节奏</h3>
+            <p>对比中文散文的流动性叙述与小é­说 的场景推进，理解不同文体对句式与词语的不同要求。</p>
+            <div class="meta"><span>进阶 · 16 讲</span><span>约 5 小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="写作" data-key="中文 写作 修改 润色 语病">
+          <figure><img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80" alt="批注与修改中的中文手稿，用于中文写作润色" loading="lazy"></figure>
+          <div class="body">
+            <span class="tag">中文写作</span>
+            <h3>修改力：好中文是改出来的</h3>
+            <p>从冗余、搭配、语序、逻辑四个角度检查中文句子，建立一套属于自己的修改清单。</p>
+            <div class="meta"><span>通用 · 14 讲</span><span>约 5 小时</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" hidden>没有找到匹配的学习模块，试试其他关键词。</p>
+    </div>
+  </section>
+
+  <!-- 作品解读 + 侧栏 -->
+  <section id="works" style="background:#eef5f9;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">作品解读</span>
+        <h2>在中文经典里，找到今天的表达答案</h2>
+        <p>中文的魅力不只在字词，也在篇章。我们挑选几篇常被提及的中文作品，从语言的角度做注解，帮助读者把阅读体验转化为可迁移的表达经验。</p>
+      </div>
+
+      <div class="split">
+        <div class="article-list" id="articleList">
+          <article class="article" data-tags="散文 阅读">
+            <span class="tag">中文散文</span>
+            <h3>月光下的文字：读朱自清的写景语言</h3>
+            <p>中文写景常常靠动词和叠词营造节奏。本篇从句子层面拆解写景散文的视觉层次，说明为什么同样的月光，在不同中文段落里会呈现出不同的速度感。</p>
+            <div class="actions">
+              <button class="act like" data-count="126">♡ <span>126</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="https://www.zhongwen.example.com/works/1">复制链接</button>
+            </div>
+          </article>
+
+          <article class="article" data-tags="小说 阅读">
+            <span class="tag">中文小说</span>
+            <h3>对话里的中文：小说怎样让人物开口</h3>
+            <p>好的中文对话不是把日常口语原样搬上纸面，而是经过节奏压缩后的“可读的口语”。我们比较三段不同年代的中文小说对话，看语言习惯如何随时代而变。</p>
+            <div class="actions">
+              <button class="act like" data-count="98">♡ <span>98</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="https://www.zhongwen.example.com/works/2">复制链接</button>
+            </div>
+          </article>
+
+          <article class="article" data-tags="诗歌 阅读">
+            <span class="tag">中文诗歌</span>
+            <h3>短句的力量：古诗语言与现代中文写作</h3>
+            <p>古诗以极短的篇幅容纳极多的信息，这种压缩能力对今天的中文写作仍有启发：删去形容词之后，名词和动词往往能撑起更有力的句子。</p>
+            <div class="actions">
+              <button class="act like" data-count="203">♡ <span>203</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy" data-link="https://www.zhongwen.example.com/works/3">复制链接</button>
+            </div>
+          </article>
+
+          <div class="quote">
+            <p>“中文的每一次改动，都先发生在人们说话和写信的方式里，然后才被词典收录。”</p>
+            <cite>—— 本站编辑部《中文观察手记》</cite>
+          </div>
+        </div>
+
+        <aside class="aside">
+          <h3>中文阅读清单</h3>
+          <ul>
+            <li><a href="#works">《中文观察》第 12 期：网络新词的寿命</a></li>
+            <li><a href="#works">汉字里的衣食住行：一组常用字源考</a></li>
+            <li><a href="#works">如何用中文写一封得体的正式邮件</a></li>
+            <li><a href="#works">中文标点使用中的五个高频争议</a></li>
+            <li><a href="#works">从朗读开始：让中文语感回到身体里</a></li>
+          </ul>
+          <h3 style="margin-top:1.4rem;">本周推荐</h3>
+          <p style="font-size:.92rem;color:var(--ink-soft);">冬日适合慢读。挑一篇千字中文散文，朗读两遍，再默写其中一句你最喜欢的句子，这就是最简单的中文练习。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 写作方法 + 时间线 -->
+  <section id="writing">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="sec-head">
+            <span class="kicker">写作方法</span>
+            <h2>中文写作的四个可靠步骤</h2>
+            <p>写作不是灵感的赌注，而是可以训练的手艺。以下四个步骤被反复使用在中文写作训练营里，适合日常记录、工作汇报与公开表达。</p>
+          </div>
+          <h3>一、先想清楚，再落笔</h3>
+          <p>写之前用一句话回答“我想让对方知道什么”。中文句子容易越写越长，先说清目的，能有效避免跑题。</p>
+          <h3>二、用短句建立骨架</h3>
+          <p>把长句切成主语明确、动作清楚的短句，再按逻辑顺序排列。短句是中文写作中最稳妥的骨架。</p>
+          <h3>三、删掉不必要的修饰</h3>
+          <p>中文的形容词很容易堆积。试着删掉一半修饰语，看句子是否反而更有力。多数情况下答案是肯定的。</p>
+          <h3>四、出声读一遍</h3>
+          <p>朗读是检查中文语感最便宜的方法。读起来别扭的地方，通常就是需要修改的地方。</p>
+        </div>
+
+        <div>
+          <h2 style="font-size:1.4rem;margin-bottom:1.2rem;">中文文化动态</h2>
+          <div class="timeline">
+            <div class="item">
+              <time>2026 年 11 月</time>
+              <h3>年度中文写作训练营收官</h3>
+              <p>本年度共 36 期中文写作训练营完成，学员累计提交超过 4 万篇短文，主题从城市生活到家庭记忆。</p>
+            </div>
+            <div class="item">
+              <time>2026 年 9 月</time>
+              <h3>汉字字形开放课上线</h3>
+              <p>面向中小学语文教师的中文字形开放课完成录制，重点讲解形声字的构成与常见误写。</p>
+            </div>
+            <div class="item">
+              <time>2026 年 6 月</time>
+              <h3>城市中文共读点增至 18 座</h3>
+              <p>中文共读活动在更多城市落地，志愿者带领读者每月完成一篇中文长文精读与一次现场分享。</p>
+            </div>
+            <div class="item">
+              <time>2026 年 3 月</time>
+              <h3>《中文观察》年刊发布</h3>
+              <p>年刊梳理过去一年中文使用中的新变化，包括新词语、标点习惯与网络表达方式。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 文化活动 -->
+  <section id="events" style="background:#eef5f9;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">文化活动</span>
+        <h2>把中文带进生活的线下活动</h2>
+        <p>阅读共学、汉字书写工作坊、中文朗读会——这些活动不要求你已经是“懂中文”的人，只要求你愿意坐下来，把一段时间交给文字。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=80" alt="图书馆阅读区，用于中文共读与阅读分享活动" loading="lazy"></figure>
+          <div class="body">
+            <span class="tag">共读</span>
+            <h3>中文共读：每月一篇长文</h3>
+            <p>提前一周发放中文长文，现场由领读人带读，逐段讨论语言细节与理解分歧。适合希望稳定阅读习惯的读者。</p>
+            <div class="meta"><span>每月第二周</span><span>免费参与</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80" alt="课堂与书写练习场景，用于中文汉字书写工作坊" loading="lazy"></figure>
+          <div class="body">
+            <span class="tag">工作坊</span>
+            <h3>汉字书写工作坊</h3>
+            <p>从基本笔画到偏旁组合，两小时专注书写。现场提供字帖与书写工具，结束时带走一张自己写的作品。</p>
+            <div class="meta"><span>每月第四周</span><span>名额 30 人</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6?auto=format&fit=crop&w=800&q=80" alt="人群与话筒，用于中文朗读会与表达分享" loading="lazy"></figure>
+          <div class="body">
+            <span class="tag">朗读</span>
+            <h3>中文朗读会：让文字出声</h3>
+            <p>每个人带一段自己喜欢的中文文本，现场朗读三分钟。不评比、不打分，只交换彼此对语言的感觉。</p>
+            <div class="meta"><span>双月一次</span><span>自由报名</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="cta" style="margin-top:2.4rem;">
+        <h2>订阅中文学习与活动通知</h2>
+        <p>每月一封邮件，包含中文学习模块更新、阅读清单与线下活动时间。不打扰，可随时退订。</p>
+        <button class="btn" id="subBtn">立即订阅</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于中文学习与本站的常见问题</h2>
+        <p>以下问题来自读者留言与活动报名表，我们整理后统一作答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中文基础一般，从哪里开始学比较好？<span class="sign">+</span></button>
+          <div class="faq-a"><p>建议从“汉字字形”模块的偏旁与部首开始，前 6 讲不需要任何基础；随后配合每月一篇的中文共读长文，边读边积累语感。不要一开始就追求词汇量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中文写作训练营是线上还是线下？<span class="sign">+</span></button>
+          <div class="faq-a"><p>以线上为主，每期 4 周，每周一次直播讲解加一次作业互评。部分城市会组织线下见面与作品朗读，报名后可在营内查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何提升中文阅读速度又不丢细节？<span class="sign">+</span></button>
+          <div class="faq-a"><p>先练习结构阅读：只找段落主题句，读完整篇再回头补细节。速度感来自对中文篇章结构的熟悉，而不是眼睛移动得更快。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本站内容可以转载或用于教学吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>非商业教学使用可以直接转载，注明来源“中文 · 汉字文化推广站”即可；商业用途请通过页脚联系方式与我们沟通授权。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">活动需要提前准备什么？<span class="sign">+</span></button>
+          <div class="faq-a"><p>共读与朗读会只需提前读完指定中文文本；书写工作坊现场提供材料，无需自备。建议提前 10 分钟到场签到。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <h4>中文 · 汉字文化推广站</h4>
+        <p>以中文为线索，连接汉字、阅读与写作。我们相信语言能力来自持续的使用，而不是一次性的记忆。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">关于中文</a></li>
+          <li><a href="#courses">学习路径</a></li>
+          <li><a href="#works">作品解读</a></li>
+          <li><a href="#writing">写作方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#events">线下活动</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#" id="contributeLink">投稿入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>邮箱：hello@zhongwen.example.com</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+          <li>中文共读点：18 座城市</li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 中文 · 汉字文化推广站　保留所有权利</span>
+      <span>关键词：中文　中文学习　汉字文化　中文写作</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 作者/投稿弹层 -->
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalDesc">欢迎分享你关于中文阅读、汉字学习或写作练习的一篇短文，我们会在一周内回复。</p>
+    <input type="text" id="mName" placeholder="你的称呼">
+    <input type="email" id="mMail" placeholder="联系邮箱">
+    <textarea id="mText" rows="3" placeholder="用几句话介绍你的投稿内容"></textarea>
+    <button class="btn" id="modalSend">提交</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航 */
+  var toggle=document.getElementById('navToggle');
+  var menu=document.getElementById('menu');
+  toggle.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕':'☰';
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰';
+    });
+  });
+
+  /* 平滑锚点 + 当前态 */
+  document.querySelectorAll('.menu a').forEach(function(a){
+    a.addEventListener('click',function(){
+      document.querySelectorAll('.menu a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips=document.querySelectorAll('#filterBar .chip');
+  var grid=document.getElementById('courseGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput=document.getElementById('searchInput');
+  var noResult=document.getElementById('noResult');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var key=(card.getAttribute('data-key')||'')+' '+card.textContent.toLowerCase();
+      var okCat=(currentCat==='all'||cat===currentCat);
+      var okKey=(!q||key.toLowerCase().indexOf(q)>-1);
+      var show=okCat&&okKey;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    noResult.hidden=shown>0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      currentCat=c.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.getAttribute('data-count'),10)||0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n=n-1;
+        span.textContent=n;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        n=n+1;
+        span.textContent=n;
+        showToast('感谢点赞，已记录你的喜欢');
+      }
+      btn.setAttribute('data-count',n);
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='★ 已收藏';
+        showToast('已收藏到你的阅读清单');
+      }
+    });
+  });
+  function copyText(text){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve){
+      var ta=document.createElement('textarea');
+      ta.value=text;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');}catch(e){}
+      document.body.removeChild(ta);resolve();
+    });
+  }
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      copyText(btn.getAttribute('data-link')||location.href).then(function(){
+        showToast('链接已复制，可以分享给朋友');
+      });
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight=null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        a.style.maxHeight=a.scrollHeight+'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 弹层 */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalDesc=document.getElementById('modalDesc');
+  function openModal(title,desc){
+    modalTitle.textContent=title;
+    modalDesc.textContent=desc;
+    modal.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click',function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal){modal.classList.remove('show');}
+  });
+  document.getElementById('contributeLink').addEventListener('click',function(e){
+    e.preventDefault();
+    openModal('投稿入口','欢迎分享你关于中文阅读、汉字学习或写作练习的一篇短文，我们会在一周内回复。');
+  });
+  document.getElementById('subBtn').addEventListener('click',function(){
+    openModal('订阅中文月报','留下邮箱即可每月收到中文学习模块更新、阅读清单与线下活动时间。');
+  });
+  document.getElementById('modalSend').addEventListener('click',function(){
+    var name=document.getElementById('mName').value.trim();
+    var mail=document.getElementById('mMail').value.trim();
+    if(!name||!mail){
+      showToast('请填写称呼与邮箱');
+      return;
+    }
+    modal.classList.remove('show');
+    document.getElementById('mName').value='';
+    document.getElementById('mMail').value='';
+    document.getElementById('mText').value='';
+    showToast('已提交，我们会在近期与你联系');
+  });
+
+  /* 卡片键盘可达性 */
+  document.querySelectorAll('.card').forEach(function(card){
+    card.addEventListener('focusin',function(){card.style.boxShadow='var(--shadow)';});
+    card.addEventListener('focusout',function(){card.style.boxShadow='';});
+  });
+})();
+</script>
+</body>
+</html>
